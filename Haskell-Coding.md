@@ -1,4 +1,39 @@
 ### 目录
+[函数](#01)
+
+[递归函数替换for语句: 计算和,阶乘,范围合计, 复制多少个字符, fibonacci数列](#02)
+
+[list 模式匹配表格](#03)
+
+[list函数用法:生成一个范围的list, list求和,长度,第一个元素,最后一个元素,头部插入,尾部插入, 交换头部两个元素, 交换尾部两个元素, List中查找元素](#04)
+
+[List 内建常用函数](#05)
+
+[List 函数编程范例套路: 拼接两个List, 反转, 交叉拼接两个List, Nat是否相等, ](#06)
+
+[递归数据类型: 计算Nat层数, 增加一个Nat, Nat转换为Int, Int转换Nat](#07)
+
+[表达式和表达式显示的字符串"1+2", 之间的互转](#08)
+
+[List 函数: 获取第二小元素, 排序, 判断为空, 判断只有一个元素](#09)
+
+[List: map, zipWith, filter](#10)
+
+[函数组合: 运行完成后的结果, 传给另外一个函数, 继续运行](#11)
+
+[Foldl And Foldr](#12)
+
+[Tree的函数: list的length和tree的size, depth, tree的节点转换为list, tree的叶子转换为list, treeMap, 元素是否在tree中, tree中最大元素, 最小的元素](#13)
+
+[RoseTree操作: RoseTree的size, 获取RoseTree的叶子List, RoseTree的节点转换为list, rosetree Map, binaryTree转换为RoseTree](#14)
+
+[Type Class 继承图示](#16)
+
+[Instances 对于自己的子类的函数, 开发: 自己的显示函数show, (==), (>=)等函数](#17)
+
+[binary search trees: 判断是否包含某个元素, 最大值, 最小值, 判断是否是BSTree, 插入元素等](#18)
+
+[运行效率分析: O(1),O(n)....](#19)
 
 <a name="01"></a>
 ### 整数函数
@@ -798,5 +833,4 @@ instance (Eq a) => Eq (BinaryTree a) where
 <a name="19"></a>
 ### 运行效率分析: O(1),O(n)....
 ![输入图片说明](https://images.gitee.com/uploads/images/2020/0614/164038_dd5442e9_7661530.png "屏幕截图.png")
-
 
